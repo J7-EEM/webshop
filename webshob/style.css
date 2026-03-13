@@ -1,18 +1,64 @@
+
+:root {
+    --base-color: #161616;
+    --base-variant: #161616;
+    --text-color:white;
+    --secondary-text:white;
+    --primary-color:white;
+    --accent-color:#f5bd02;
+}
+.darkmode {
+    --base-color: white;
+    --base-variant: white;
+    --text-color:#161616;
+    --secondary-text:#161616;
+    --primary-color:#161616;
+    --accent-color:#f5bd02;
+}
+#btn-switch {
+
+    height: 50px;
+    width: 50px;
+    padding: 0;
+    border-radius: 50%;
+    background-color:var(--base-color); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 20px;
+    bottom:0;
+}
+
+#btn-switch svg{
+    fill: var(--accent-color)
+}
+
+#btn-switch svg:last-child{
+    display: none;
+}
+.darkmode #btn-switch svg:first-child {
+    display: none;
+}
+
+.darkmode #btn-switch svg:last-child {
+    display: block;
+}
 body{
     font-family: Arial, sans-serif;
-    background-color: #000;
-    color: #fff;
+    background-color: var(--base-color);
+    color: var(--base-color);
     margin:0;
 }
 
 header{
-    background:#000;
-    border-bottom:3px solid #D4AF37;
+    background:var(--base-color);
+    border-bottom:3px solid var(--accent-color);
     padding:20px;
 }
 
 h1{
-    color:#D4AF37;
+    color:var(--accent-color);
 }
 
 .container{
@@ -22,25 +68,32 @@ h1{
 }
 
 .product{
-    background:#111;
+    background-color: var(--base-color);
+    border: 1px solid var(--accent-color);
     padding:20px;
     margin-bottom:20px;
-    border:1px solid #D4AF37;
     border-radius:8px;
 }
 
+.product h2{
+    color:var(--accent-color);
+}
+
+.product p{
+    color:var(--text-color);
+}
 button{
-    background:#D4AF37;
+    background:var(--accent-color);
     border:none;
     padding:10px 15px;
-    color:black;
+    color:var(--base-color);
     font-weight:bold;
     border-radius:5px;
     cursor:pointer;
 }
 
 button:hover{
-    background:#c59b2f;
+    background:var(--accent-color);
 }
 
 input, textarea{
@@ -48,14 +101,14 @@ input, textarea{
     padding:10px;
     margin-top:5px;
     margin-bottom:15px;
-    border:1px solid #D4AF37;
+    border:1px solid var(--accent-color);
     border-radius:5px;
-    background:#000;
-    color:white;
+    background:var(--base-color);
+    color:var(--base-color);
 }
 
 a{
-    color:#D4AF37;
+    color:var(--accent-color);
     text-decoration:none;
     font-weight:bold;
 }
@@ -70,4 +123,13 @@ a:hover{
 
 .search{
     margin-top:10px;
+}
+h3 {
+    color: var(--text-color);
+}
+h4{
+    color: var(--text-color);
+}
+p{
+    color: var(--text-color);
 }
