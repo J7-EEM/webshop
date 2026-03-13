@@ -1,32 +1,34 @@
 <!DOCTYPE html>
 <html>
 <head>
+<link rel="stylesheet" href="style.css">
 <title>Product toevoegen</title>
 </head>
 
 <body>
 
+
+<div class="container">
+
 <h1>Product toevoegen</h1>
 
 <form method="POST" action="opslaan.php">
 
-Naam:<br>
-<input type="text" name="naam" required><br><br>
+Naam:
+<input type="text" name="naam">
 
-Prijs:<br>
-<input type="number" step="0.01" name="prijs" required><br><br>
+Prijs:
+<input type="number" step="0.01" name="prijs">
 
-Categorie:<br>
-<input type="text" name="categorie" required><br><br>
+Categorie:
+<input type="text" name="categorie">
 
-Beschrijving:<br>
-<textarea name="beschrijving"></textarea><br><br>
+Beschrijving:
+<textarea name="beschrijving"></textarea>
 
 <button type="submit">Opslaan</button>
 
 </form>
-
-<br>
 
 <a href="index.php">Terug naar overzicht</a>
 

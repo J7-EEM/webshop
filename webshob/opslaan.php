@@ -1,5 +1,5 @@
 <?php
-
+require 'header.php';
 include 'config.php';
 
 $naam = $_POST['naam'];
