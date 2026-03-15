@@ -14,16 +14,16 @@
 
 <form method="POST" action="opslaan.php">
 
-Naam:
-<input type="text" name="naam">
+<h3>Naam:</h3>
+<input type="text" name="naam" >
 
-Prijs:
+<h3>Prijs:</h3>
 <input type="number" step="0.01" name="prijs">
 
-Categorie:
+<h3>Categorie:</h3>
 <input type="text" name="categorie">
 
-Beschrijving:
+<h3>Beschrijving:</h3>
 <textarea name="beschrijving"></textarea>
 
 <button type="submit">Opslaan</button>

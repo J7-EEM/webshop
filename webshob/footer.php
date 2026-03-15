@@ -1,4 +1,3 @@
 <footer>
-      <p>© 2026 Basher Al Ali | </p>
-      <a href="privacy.html" class="active"> Privacy Policy</a>
+      <p>© 2026 Basher Al Ali | Privacy Policy</p>
   </footer>

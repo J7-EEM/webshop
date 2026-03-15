@@ -108,9 +108,9 @@ input, textarea{
 }
 
 a{
-    color:var(--accent-color);
     text-decoration:none;
     font-weight:bold;
+    color: var(--text-color);
 }
 
 a:hover{
@@ -124,12 +124,32 @@ a:hover{
 .search{
     margin-top:10px;
 }
-h3 {
+footer{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: flex-start;
+	align-items: stretch;
+	align-content: stretch;
+    position: fixed;
+    bottom:0;
     color: var(--text-color);
+    background-color: var(--base-color);
 }
-h4{
+footer a{
+    font-size: 1.0rem;
     color: var(--text-color);
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
 }
-p{
+
+footer a:hover,
+footer :active{
+    color:var(--accent-color);
+    border-bottom: 3px solid var(--accent-color);
+}
+
+h3{
     color: var(--text-color);
 }
